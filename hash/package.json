@@ -6,6 +6,6 @@
   "license": "ISC",
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.163.0",
-    "libsodium-wrappers": "^0.7.10"
+    "libsodium-wrappers": "^0.8.2"
   }
 }
